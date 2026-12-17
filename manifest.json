@@ -1,0 +1,27 @@
+{
+  "name": "チャレンジカレンダー｜30日チャレンジのスタンプカレンダー",
+  "short_name": "チャレンジカレンダー",
+  "description": "チャレンジを作る：例（腕立て・スクワット・英単語・読書・早起き・日記・野菜を食べる・ストレッチ・漢字・家の手伝い・スマホ時間を減らす・なわとび）か自分で。期間（7・14・21・30・66日）、記録する数（回・分・個・ページ／なし）、ステップ",
+  "id": "/challenge-calendar/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#e11d48",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
